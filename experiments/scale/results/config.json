@@ -1,0 +1,20 @@
+{
+  "seed": 20261213,
+  "draws": 20,
+  "source_md5": {
+    "scope40": "d4dcd885af8c1e7cf979f85ba6696f28",
+    "scope95": "0cc5ea260988cb1fd01c250f9b62df54",
+    "cath40": "616510a3b21d45500b26dd5ae9a040d6"
+  },
+  "dimensions": [
+    8,
+    16,
+    24,
+    27,
+    32,
+    48,
+    64
+  ],
+  "dtype": "float32",
+  "numpy": "1.26.4"
+}

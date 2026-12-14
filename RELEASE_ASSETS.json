@@ -1,0 +1,30 @@
+{
+  "version": "v0.2.0",
+  "extract_to": "repository root",
+  "archives": [
+    {
+      "file": "progres-data.zip",
+      "bytes": 7997375,
+      "files": 6475,
+      "sha256": "afcc396c66c3bd8deab00b64b9c121bcba907c73cd2bb43bf803c17c478af4db"
+    },
+    {
+      "file": "progres-extra-arrays.zip",
+      "bytes": 57736518,
+      "files": 48,
+      "sha256": "e7055c045dcc18beed75b3d212608a99db7435196817850c640b2bae5e9acc7b"
+    },
+    {
+      "file": "progres-runs.zip",
+      "bytes": 179655041,
+      "files": 27,
+      "sha256": "567d390baec176969a0a9ea332e98e7ad147c9215ca7d6dc9bb65e9be2c119a9"
+    },
+    {
+      "file": "progres-weights.zip",
+      "bytes": 51413476,
+      "files": 11,
+      "sha256": "12a722f2d02a227f7a60054b3923ea39ff4e0dc96981432e974a741d957bd87e"
+    }
+  ]
+}

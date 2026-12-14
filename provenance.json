@@ -1,0 +1,71 @@
+{
+  "upstream_commit": "94b2df3fcb1684acfdf69486d6ee0d95fcac5043",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/progres/progres.py",
+      "path": "vendor\\progres.py",
+      "bytes": 31028,
+      "sha256": "8c3dbbf8dcb94b1605e75bab04c21d7e83d9bf012f951d86a28591b2f63ef6ab"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/train.py",
+      "path": "vendor\\train.py",
+      "bytes": 23116,
+      "sha256": "d58a760560a1ee9143e741898d081e682eebc524efcaa2dc8ccbdbc0d36373dd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/scope_val.py",
+      "path": "vendor\\scope_val.py",
+      "bytes": 6479,
+      "sha256": "174ad7ab96b1e477608722ea72101e792a853edf443281799441d46ff069936f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/LICENSE",
+      "path": "vendor\\LICENSE",
+      "bytes": 4862,
+      "sha256": "92cf009c9b2812e128e89c52309ac34c8c03c119d2ac4fda876fcfc8d729aae5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/README.md",
+      "path": "vendor\\README.md",
+      "bytes": 15626,
+      "sha256": "01671a35dce1bc0d101bfe8f48ec067b595e456b701bfa3f60e9286bc1ca4c05"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/dataset/train_sid.txt",
+      "path": "data\\splits\\train_sid.txt",
+      "bytes": 519999,
+      "sha256": "37b99c47511fb84c4714a535572f95d36bcae8c85bdfbcb0f1f7332d41734f3b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/dataset/search_all.txt",
+      "path": "data\\splits\\search_all.txt",
+      "bytes": 259421,
+      "sha256": "d72de60c0087964f457dd58b4bf022e7b75a0cc9ad59b9e8e66e3234360127b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/dataset/val_unseen_sid.txt",
+      "path": "data\\splits\\val_unseen_sid.txt",
+      "bytes": 3398,
+      "sha256": "10bf36236962d333845d19d2685ebbdd123af2898e2c161fee0dcebabda17432"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/dataset/test_unseen_sid.txt",
+      "path": "data\\splits\\test_unseen_sid.txt",
+      "bytes": 6769,
+      "sha256": "bf2faabd5781dadba2dddb2d9fa80c1a46f0093d55b1cdc7d960e3281bc8bff0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/greener-group/progres/94b2df3fcb1684acfdf69486d6ee0d95fcac5043/scripts/training_coords.tgz",
+      "path": "data\\raw\\training_coords.tgz",
+      "bytes": 61058069,
+      "sha256": "abb62805db9ec8fade8966c2603baeba40f252ad3a1cb392a7610eb73f35bdf9"
+    },
+    {
+      "url": "https://zenodo.org/records/18245422/files/trained_model.pt?download=1",
+      "path": "models\\progres_pretrained.pt",
+      "bytes": 12819493,
+      "sha256": "3fa3de9af77527da3efb8f2ee33ad05e678303d4e9cbe1f25a3916a106e56be3"
+    }
+  ]
+}

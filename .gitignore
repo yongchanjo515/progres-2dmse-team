@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.aws/
+/runs/
+/generated/
+/archive/
+/results/
+/training/models/
+/training/data/coords/
+/history/original_logs.zip
+/experiments/scale/data/
+/experiments/contacts/results/*.npz

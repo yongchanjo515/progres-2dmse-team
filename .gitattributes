@@ -1,0 +1,8 @@
+*.csv -text
+*.npz binary
+*.npy binary
+*.zip binary
+*.pt binary
+*.pdf binary
+*.png binary
+/training/data/scale_manifest.json -text

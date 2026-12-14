@@ -1,0 +1,1709 @@
+[
+  {
+    "id": "d6_128_seed42",
+    "group": "core",
+    "alias": "d6_128",
+    "seed": 42,
+    "mode": "fair_d6_128",
+    "training_settings": [
+      [
+        6,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_128_seed42_001/checkpoint_fair_d6_128.pt",
+    "sha256": "04ffe80e54c5fee4630638ed722f326916ca04928f5e40672066e54410553655",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_128_seed42.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_128_seed42_001",
+    "queries": "evidence/runs/fourway_fair_d6_128_seed42_001/queries_fair_d6_128.csv"
+  },
+  {
+    "id": "d6_32_seed42",
+    "group": "core",
+    "alias": "d6_32",
+    "seed": 42,
+    "mode": "fair_d6_32",
+    "training_settings": [
+      [
+        6,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_32_seed42_001/checkpoint_fair_d6_32.pt",
+    "sha256": "5040bb1a1889f813ba488e1e629f60ca0701fbc86f311dd1c7cba5410eb0332c",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_32_seed42.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_32_seed42_001",
+    "queries": "evidence/runs/fourway_fair_d6_32_seed42_001/queries_fair_d6_32.csv"
+  },
+  {
+    "id": "d3_128_seed42",
+    "group": "core",
+    "alias": "d3_128",
+    "seed": 42,
+    "mode": "dedicated_early128",
+    "training_settings": [
+      [
+        3,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_full128_seed42_001/checkpoint_dedicated_early128.pt",
+    "sha256": "c810bbfabfc29db6b9c7ee242e1ae832efe37a3a8a9e450c5c5405f35f8b0c57",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_128_seed42.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_full128_seed42_001",
+    "queries": "evidence/runs/depth3_full128_seed42_001/queries_dedicated_early128.csv"
+  },
+  {
+    "id": "d3_32_seed42",
+    "group": "core",
+    "alias": "d3_32",
+    "seed": 42,
+    "mode": "dedicated_early32",
+    "training_settings": [
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_controls_seed42_001/checkpoint_dedicated_early32.pt",
+    "sha256": "e10ca996cc9ecd727874d16160ae426eb68ef3b38310b1485cd79ec8a9a80daa",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_32_seed42.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_controls_seed42_001",
+    "queries": "evidence/runs/depth3_controls_seed42_001/queries_dedicated_early32.csv"
+  },
+  {
+    "id": "two_d_seed42",
+    "group": "core",
+    "alias": "two_d",
+    "seed": 42,
+    "mode": "2d_task_only",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_controls_seed42_001/checkpoint_2d_task_only.pt",
+    "sha256": "91ffa4c97a8238f4edf8fc9752b04b22115561d3668d103cad9e530453632e70",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/two_d_seed42.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_controls_seed42_001",
+    "queries": "evidence/runs/depth3_controls_seed42_001/queries_2d_task_only.csv"
+  },
+  {
+    "id": "d6_128_seed43",
+    "group": "core",
+    "alias": "d6_128",
+    "seed": 43,
+    "mode": "fair_d6_128",
+    "training_settings": [
+      [
+        6,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_128_seed43_001/checkpoint_fair_d6_128.pt",
+    "sha256": "09a14ab8fc5e3512044f3bc61405b8741b402fc4b6ffd5d89fcfcc22db55096a",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_128_seed43.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_128_seed43_001",
+    "queries": "evidence/runs/fourway_fair_d6_128_seed43_001/queries_fair_d6_128.csv"
+  },
+  {
+    "id": "d6_32_seed43",
+    "group": "core",
+    "alias": "d6_32",
+    "seed": 43,
+    "mode": "fair_d6_32",
+    "training_settings": [
+      [
+        6,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_32_seed43_001/checkpoint_fair_d6_32.pt",
+    "sha256": "7c338fa1a879fc90e87e07da651c8bb35c950b6e1f22de2c384f894331f7e48a",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_32_seed43.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_32_seed43_001",
+    "queries": "evidence/runs/fourway_fair_d6_32_seed43_001/queries_fair_d6_32.csv"
+  },
+  {
+    "id": "d3_128_seed43",
+    "group": "core",
+    "alias": "d3_128",
+    "seed": 43,
+    "mode": "dedicated_early128",
+    "training_settings": [
+      [
+        3,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed43_001/checkpoint_dedicated_early128.pt",
+    "sha256": "3339cd2a0b8daa80c2f1bfe757447397c7824c3465f883e8a93d2c7f153344f5",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_128_seed43.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed43_001",
+    "queries": "evidence/runs/depth3_four_seed43_001/queries_dedicated_early128.csv"
+  },
+  {
+    "id": "d3_32_seed43",
+    "group": "core",
+    "alias": "d3_32",
+    "seed": 43,
+    "mode": "dedicated_early32",
+    "training_settings": [
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_dedicated32_seed43_001/checkpoint_dedicated_early32.pt",
+    "sha256": "aac966db4c1d83a9bc0cfe807ad32e9ea5d44b84074edb9418d4bff079ab8ed5",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_32_seed43.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_dedicated32_seed43_001",
+    "queries": "evidence/runs/depth3_dedicated32_seed43_001/queries_dedicated_early32.csv"
+  },
+  {
+    "id": "two_d_seed43",
+    "group": "core",
+    "alias": "two_d",
+    "seed": 43,
+    "mode": "2d_task_only",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed43_001/checkpoint_2d_task_only.pt",
+    "sha256": "75e649549eaf741be1a49ea2d322ea3a8735539ffbec30f5836491bd223c44ff",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/two_d_seed43.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed43_001",
+    "queries": "evidence/runs/depth3_four_seed43_001/queries_2d_task_only.csv"
+  },
+  {
+    "id": "d6_128_seed44",
+    "group": "core",
+    "alias": "d6_128",
+    "seed": 44,
+    "mode": "fair_d6_128",
+    "training_settings": [
+      [
+        6,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_128_seed44_001/checkpoint_fair_d6_128.pt",
+    "sha256": "25329d5510cc29e7fefdc31e772461773e4996826ffda2aa841b6a81878e3b2b",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_128_seed44.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_128_seed44_001",
+    "queries": "evidence/runs/fourway_fair_d6_128_seed44_001/queries_fair_d6_128.csv"
+  },
+  {
+    "id": "d6_32_seed44",
+    "group": "core",
+    "alias": "d6_32",
+    "seed": 44,
+    "mode": "fair_d6_32",
+    "training_settings": [
+      [
+        6,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_32_seed44_001/checkpoint_fair_d6_32.pt",
+    "sha256": "0102ec44886eed442cb937cd35513818691e11fd4b4e8fae6632dd40803fe70a",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_32_seed44.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_32_seed44_001",
+    "queries": "evidence/runs/fourway_fair_d6_32_seed44_001/queries_fair_d6_32.csv"
+  },
+  {
+    "id": "d3_128_seed44",
+    "group": "core",
+    "alias": "d3_128",
+    "seed": 44,
+    "mode": "dedicated_early128",
+    "training_settings": [
+      [
+        3,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed44_001/checkpoint_dedicated_early128.pt",
+    "sha256": "ef080dfc2de0183e0192b17f2acb2aa41789f47764c64d88acbd84e8d165fee7",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_128_seed44.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed44_001",
+    "queries": "evidence/runs/depth3_four_seed44_001/queries_dedicated_early128.csv"
+  },
+  {
+    "id": "d3_32_seed44",
+    "group": "core",
+    "alias": "d3_32",
+    "seed": 44,
+    "mode": "dedicated_early32",
+    "training_settings": [
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_dedicated32_seed44_001/checkpoint_dedicated_early32.pt",
+    "sha256": "213cc56be2eea1711256dfadd284ec8d3fe515895e2a0e711ad357a5c8be56cd",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_32_seed44.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_dedicated32_seed44_001",
+    "queries": "evidence/runs/depth3_dedicated32_seed44_001/queries_dedicated_early32.csv"
+  },
+  {
+    "id": "two_d_seed44",
+    "group": "core",
+    "alias": "two_d",
+    "seed": 44,
+    "mode": "2d_task_only",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed44_001/checkpoint_2d_task_only.pt",
+    "sha256": "e7ec149ae3a1588e1def4fa2c4fad32f9774ec687c96e6b668b6c6504b397df1",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/two_d_seed44.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed44_001",
+    "queries": "evidence/runs/depth3_four_seed44_001/queries_2d_task_only.csv"
+  },
+  {
+    "id": "d6_128_seed45",
+    "group": "core",
+    "alias": "d6_128",
+    "seed": 45,
+    "mode": "fair_d6_128",
+    "training_settings": [
+      [
+        6,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_128_seed45_001/checkpoint_fair_d6_128.pt",
+    "sha256": "3b4460a562ab5ed98cea085588c44054663ee51acb43bb7e08fed096b3bd97d2",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_128_seed45.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_128_seed45_001",
+    "queries": "evidence/runs/fourway_fair_d6_128_seed45_001/queries_fair_d6_128.csv"
+  },
+  {
+    "id": "d6_32_seed45",
+    "group": "core",
+    "alias": "d6_32",
+    "seed": 45,
+    "mode": "fair_d6_32",
+    "training_settings": [
+      [
+        6,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_32_seed45_001/checkpoint_fair_d6_32.pt",
+    "sha256": "2bb0c3d25987b3a6cce7b71800c2eaaf2984f18c79b7e78f410b033089ed0f1c",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_32_seed45.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_32_seed45_001",
+    "queries": "evidence/runs/fourway_fair_d6_32_seed45_001/queries_fair_d6_32.csv"
+  },
+  {
+    "id": "d3_128_seed45",
+    "group": "core",
+    "alias": "d3_128",
+    "seed": 45,
+    "mode": "dedicated_early128",
+    "training_settings": [
+      [
+        3,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed45_001/checkpoint_dedicated_early128.pt",
+    "sha256": "0b2684256b060b1cf1dff406d692d63a4adf69b5f1ad7a1e2bd2d6977180e287",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_128_seed45.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed45_001",
+    "queries": "evidence/runs/depth3_four_seed45_001/queries_dedicated_early128.csv"
+  },
+  {
+    "id": "d3_32_seed45",
+    "group": "core",
+    "alias": "d3_32",
+    "seed": 45,
+    "mode": "dedicated_early32",
+    "training_settings": [
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_dedicated32_seed45_001/checkpoint_dedicated_early32.pt",
+    "sha256": "72a6b98b483ebf93be306f3575010ea72a0f39df51df78e75409c3141ee493ec",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_32_seed45.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_dedicated32_seed45_001",
+    "queries": "evidence/runs/depth3_dedicated32_seed45_001/queries_dedicated_early32.csv"
+  },
+  {
+    "id": "two_d_seed45",
+    "group": "core",
+    "alias": "two_d",
+    "seed": 45,
+    "mode": "2d_task_only",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed45_001/checkpoint_2d_task_only.pt",
+    "sha256": "89c81510f0baae5d8398604d1a97647f87f157022a2e44e446e40bf9a8413c35",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/two_d_seed45.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed45_001",
+    "queries": "evidence/runs/depth3_four_seed45_001/queries_2d_task_only.csv"
+  },
+  {
+    "id": "d6_128_seed46",
+    "group": "core",
+    "alias": "d6_128",
+    "seed": 46,
+    "mode": "fair_d6_128",
+    "training_settings": [
+      [
+        6,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_128_seed46_001/checkpoint_fair_d6_128.pt",
+    "sha256": "b9f0cbee218679a6256ff27bb8fe8dd1cf257d89e40d127827fef86f46429eb3",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_128_seed46.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_128_seed46_001",
+    "queries": "evidence/runs/fourway_fair_d6_128_seed46_001/queries_fair_d6_128.csv"
+  },
+  {
+    "id": "d6_32_seed46",
+    "group": "core",
+    "alias": "d6_32",
+    "seed": 46,
+    "mode": "fair_d6_32",
+    "training_settings": [
+      [
+        6,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/fourway_fair_d6_32_seed46_001/checkpoint_fair_d6_32.pt",
+    "sha256": "866f30420fb6096e9ca8f939d52c9f04761eda5ffc753ef7e94c9a5bc34c6b10",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d6_32_seed46.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/fourway_fair_d6_32_seed46_001",
+    "queries": "evidence/runs/fourway_fair_d6_32_seed46_001/queries_fair_d6_32.csv"
+  },
+  {
+    "id": "d3_128_seed46",
+    "group": "core",
+    "alias": "d3_128",
+    "seed": 46,
+    "mode": "dedicated_early128",
+    "training_settings": [
+      [
+        3,
+        128
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed46_001/checkpoint_dedicated_early128.pt",
+    "sha256": "3010b0fb2855c98163e5858e3a1fb9ec70eec4344bb578514293e3a749cc382d",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_128_seed46.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed46_001",
+    "queries": "evidence/runs/depth3_four_seed46_001/queries_dedicated_early128.csv"
+  },
+  {
+    "id": "d3_32_seed46",
+    "group": "core",
+    "alias": "d3_32",
+    "seed": 46,
+    "mode": "dedicated_early32",
+    "training_settings": [
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_dedicated32_seed46_001/checkpoint_dedicated_early32.pt",
+    "sha256": "79bc37acd9767e778c9d1bd2164d5f8efb95730f7feaa787d90da80834c4d6dd",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/d3_32_seed46.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_dedicated32_seed46_001",
+    "queries": "evidence/runs/depth3_dedicated32_seed46_001/queries_dedicated_early32.csv"
+  },
+  {
+    "id": "two_d_seed46",
+    "group": "core",
+    "alias": "two_d",
+    "seed": 46,
+    "mode": "2d_task_only",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "source_checkpoint": "runs/depth3_four_seed46_001/checkpoint_2d_task_only.pt",
+    "sha256": "a3b37026b94cc008e1ce0889db06c087debbaa2b7ba3cc7b4626f51f7702f8b5",
+    "architecture": "shared_head",
+    "path": "models/checkpoints/two_d_seed46.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth3_four_seed46_001",
+    "queries": "evidence/runs/depth3_four_seed46_001/queries_2d_task_only.csv"
+  },
+  {
+    "id": "depth36_deephead2_separate2_seed42_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_separate2_seed42_001/checkpoint_two_d_depth36_deephead2.pt",
+    "sha256": "7fb3b78b46399e2f9f0a73d21dd343e3bae023f923b542f6afc01d1cf1451412",
+    "seed": 42,
+    "mode": "two_d_depth36_deephead2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_deephead2_separate2_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_separate2_seed42_001",
+    "queries": "evidence/runs/depth36_deephead2_separate2_seed42_001/queries_two_d_depth36_deephead2.csv"
+  },
+  {
+    "id": "depth36_deephead2_shared2_seed43_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_shared2_seed43_001/checkpoint_two_d_depth36_shared2control.pt",
+    "sha256": "894b8ccf59318b9582b3bcbade0bf4b8cbb2eace7283eecc83ec5139ed303fbf",
+    "seed": 43,
+    "mode": "two_d_depth36_shared2control",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deephead2_shared2_seed43_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_shared2_seed43_001",
+    "queries": "evidence/runs/depth36_deephead2_shared2_seed43_001/queries_two_d_depth36_shared2control.csv"
+  },
+  {
+    "id": "depth36_deephead2_separate2_seed43_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_separate2_seed43_001/checkpoint_two_d_depth36_deephead2.pt",
+    "sha256": "dfcc2a61b9bcd3e8d3d9dd7f29b68b5a99332f88a386f97a1a7854b275403779",
+    "seed": 43,
+    "mode": "two_d_depth36_deephead2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_deephead2_separate2_seed43_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_separate2_seed43_001",
+    "queries": "evidence/runs/depth36_deephead2_separate2_seed43_001/queries_two_d_depth36_deephead2.csv"
+  },
+  {
+    "id": "depth36_deephead2_shared2_seed44_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_shared2_seed44_001/checkpoint_two_d_depth36_shared2control.pt",
+    "sha256": "ccf4a19a49829b0ed2fa375fb1abc37f9507688ae6ca6ef6c550cb52208becb1",
+    "seed": 44,
+    "mode": "two_d_depth36_shared2control",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deephead2_shared2_seed44_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_shared2_seed44_001",
+    "queries": "evidence/runs/depth36_deephead2_shared2_seed44_001/queries_two_d_depth36_shared2control.csv"
+  },
+  {
+    "id": "depth36_deephead2_separate2_seed44_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_separate2_seed44_001/checkpoint_two_d_depth36_deephead2.pt",
+    "sha256": "f75451a38a9a7382cb5c7d8fba54f00dfb2c5e68097e58dd5d3eccaa3cc950f8",
+    "seed": 44,
+    "mode": "two_d_depth36_deephead2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_deephead2_separate2_seed44_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_separate2_seed44_001",
+    "queries": "evidence/runs/depth36_deephead2_separate2_seed44_001/queries_two_d_depth36_deephead2.csv"
+  },
+  {
+    "id": "depth36_deephead2_shared2_seed45_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_shared2_seed45_001/checkpoint_two_d_depth36_shared2control.pt",
+    "sha256": "b9b435617c641c713aea97b2f2febc9d3c99b502b6485bc51c6f529c92200bbd",
+    "seed": 45,
+    "mode": "two_d_depth36_shared2control",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deephead2_shared2_seed45_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_shared2_seed45_001",
+    "queries": "evidence/runs/depth36_deephead2_shared2_seed45_001/queries_two_d_depth36_shared2control.csv"
+  },
+  {
+    "id": "depth36_deephead2_separate2_seed45_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_separate2_seed45_001/checkpoint_two_d_depth36_deephead2.pt",
+    "sha256": "aacfe3d021335e91dcfa071b29ee991b40fa8b71a0dbe3a8497b52b137e40ba0",
+    "seed": 45,
+    "mode": "two_d_depth36_deephead2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_deephead2_separate2_seed45_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_separate2_seed45_001",
+    "queries": "evidence/runs/depth36_deephead2_separate2_seed45_001/queries_two_d_depth36_deephead2.csv"
+  },
+  {
+    "id": "depth36_deephead2_shared2_seed46_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_shared2_seed46_001/checkpoint_two_d_depth36_shared2control.pt",
+    "sha256": "a45d3d8d7408c70f0cd0d726a38ec6f1b89c2b7333be88d232f8e8f1b9ec92eb",
+    "seed": 46,
+    "mode": "two_d_depth36_shared2control",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deephead2_shared2_seed46_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_shared2_seed46_001",
+    "queries": "evidence/runs/depth36_deephead2_shared2_seed46_001/queries_two_d_depth36_shared2control.csv"
+  },
+  {
+    "id": "depth36_deephead2_separate2_seed46_001",
+    "group": "followup",
+    "study": "depth36_deephead2_001",
+    "source_checkpoint": "runs/depth36_deephead2_separate2_seed46_001/checkpoint_two_d_depth36_deephead2.pt",
+    "sha256": "56cd1655f8b99393fb44fb868802714cddaf4a9282aa885c351b42624fb02174",
+    "seed": 46,
+    "mode": "two_d_depth36_deephead2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_deephead2_separate2_seed46_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deephead2_separate2_seed46_001",
+    "queries": "evidence/runs/depth36_deephead2_separate2_seed46_001/queries_two_d_depth36_deephead2.csv"
+  },
+  {
+    "id": "depth36_deepweight2_seed42_001",
+    "group": "followup",
+    "study": "depth36_deepweight_001",
+    "source_checkpoint": "runs/depth36_deepweight2_seed42_001/checkpoint_two_d_depth36_deepweight2.pt",
+    "sha256": "44fd94ea92599eb5ef1b7d083b4dadb73cb13968c668c67a7c6c3ac57ec2522f",
+    "seed": 42,
+    "mode": "two_d_depth36_deepweight2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deepweight2_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deepweight2_seed42_001",
+    "queries": "evidence/runs/depth36_deepweight2_seed42_001/queries_two_d_depth36_deepweight2.csv"
+  },
+  {
+    "id": "depth36_deepweight4_seed42_001",
+    "group": "followup",
+    "study": "depth36_deepweight_001",
+    "source_checkpoint": "runs/depth36_deepweight4_seed42_001/checkpoint_two_d_depth36_deepweight4.pt",
+    "sha256": "ed10d23db4d444971b1fc6b26a047efad1cc056bee0d4193498d475947bdc435",
+    "seed": 42,
+    "mode": "two_d_depth36_deepweight4",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "shared_head",
+    "path": "models/checkpoints/depth36_deepweight4_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_deepweight4_seed42_001",
+    "queries": "evidence/runs/depth36_deepweight4_seed42_001/queries_two_d_depth36_deepweight4.csv"
+  },
+  {
+    "id": "depth36_prefix_recovery2_seed42_001",
+    "group": "followup",
+    "study": "depth36_prefix_recovery_001",
+    "source_checkpoint": "runs/depth36_prefix_recovery2_seed42_001/checkpoint_two_d_deephead2_prefix2.pt",
+    "sha256": "b27ce75fb0e7accdd95da8278752c255becf44d36e36bd21a4d4a7f349bc6559",
+    "seed": 42,
+    "mode": "two_d_deephead2_prefix2",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_prefix_recovery2_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_prefix_recovery2_seed42_001",
+    "queries": "evidence/runs/depth36_prefix_recovery2_seed42_001/queries_two_d_deephead2_prefix2.csv"
+  },
+  {
+    "id": "depth36_prefix_recovery4_seed42_001",
+    "group": "followup",
+    "study": "depth36_prefix_recovery_001",
+    "source_checkpoint": "runs/depth36_prefix_recovery4_seed42_001/checkpoint_two_d_deephead2_prefix4.pt",
+    "sha256": "6498581e40292598350368f43263a7b8cd9e992adbf16878c158c79da128d147",
+    "seed": 42,
+    "mode": "two_d_deephead2_prefix4",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_prefix_recovery4_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_prefix_recovery4_seed42_001",
+    "queries": "evidence/runs/depth36_prefix_recovery4_seed42_001/queries_two_d_deephead2_prefix4.csv"
+  },
+  {
+    "id": "depth36_specialist_teacher_seed42_001",
+    "group": "followup",
+    "study": "depth36_specialist_teacher_001",
+    "source_checkpoint": "runs/depth36_specialist_teacher_seed42_001/checkpoint_two_d_specialist32_teacher.pt",
+    "sha256": "0688fff27ad242383d75e60f360c6039deaf9b26a3346a948313b50201fb9468",
+    "seed": 42,
+    "mode": "two_d_specialist32_teacher",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_specialist_teacher_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_specialist_teacher_seed42_001",
+    "queries": "evidence/runs/depth36_specialist_teacher_seed42_001/queries_two_d_specialist32_teacher.csv"
+  },
+  {
+    "id": "depth36_symmetric_seed42_001",
+    "group": "followup",
+    "study": "depth36_symmetric_001",
+    "source_checkpoint": "runs/depth36_symmetric_seed42_001/checkpoint_two_d_depth36_symmetric.pt",
+    "sha256": "55fb1ee203b4c4d6813cfa23ad6a4313e2bc0c954f2575a50270eacf8714338c",
+    "seed": 42,
+    "mode": "two_d_depth36_symmetric",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_symmetric_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_symmetric_seed42_001",
+    "queries": "evidence/runs/depth36_symmetric_seed42_001/queries_two_d_depth36_symmetric.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p6_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p6_seed42_001/checkpoint_two_d_specialist32_w0p6.pt",
+    "sha256": "793251cfad3a94f674f3b59dd3b16aa1e8a2793480e9725a92c87f9159276d85",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p6",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p6_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p6_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p6_seed42_001/queries_two_d_specialist32_w0p6.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p65_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p65_seed42_001/checkpoint_two_d_specialist32_w0p65.pt",
+    "sha256": "a748a58d04b65cb1fd45ffc626c574151f96ee1e19648440bd7837e8043e3183",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p65",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p65_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p65_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p65_seed42_001/queries_two_d_specialist32_w0p65.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p5_seed43_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p5_seed43_001/checkpoint_two_d_specialist32_w0p5.pt",
+    "sha256": "43e5ddfb2c051e6c32135ccbe59673f5f59d08e502015a787ce468b282fbe998",
+    "seed": 43,
+    "mode": "two_d_specialist32_w0p5",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p5_seed43_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p5_seed43_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p5_seed43_001/queries_two_d_specialist32_w0p5.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p75_seed43_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p75_seed43_001/checkpoint_two_d_specialist32_w0p75.pt",
+    "sha256": "9667594b7fee1ce04f63a8aa1a5628551482afb5dd02ea666854bed610a9e98c",
+    "seed": 43,
+    "mode": "two_d_specialist32_w0p75",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p75_seed43_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p75_seed43_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p75_seed43_001/queries_two_d_specialist32_w0p75.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p65_seed43_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p65_seed43_001/checkpoint_two_d_specialist32_w0p65.pt",
+    "sha256": "9d4a0f1169464d68702229fad84c2e4a82f4c8616d1a9daf7423777307e9bbee",
+    "seed": 43,
+    "mode": "two_d_specialist32_w0p65",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p65_seed43_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p65_seed43_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p65_seed43_001/queries_two_d_specialist32_w0p65.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p5_seed44_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p5_seed44_001/checkpoint_two_d_specialist32_w0p5.pt",
+    "sha256": "6a5efd4be53e1b9e2b8e427fceae2b6d0a3faf87f5d0d0d5c07488a5a4390220",
+    "seed": 44,
+    "mode": "two_d_specialist32_w0p5",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p5_seed44_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p5_seed44_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p5_seed44_001/queries_two_d_specialist32_w0p5.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p75_seed44_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p75_seed44_001/checkpoint_two_d_specialist32_w0p75.pt",
+    "sha256": "f296eca0fc27c453eee60d2d5eed80c617183c2713e039a7ea9e20dbbdce6d5e",
+    "seed": 44,
+    "mode": "two_d_specialist32_w0p75",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p75_seed44_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p75_seed44_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p75_seed44_001/queries_two_d_specialist32_w0p75.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p65_seed44_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p65_seed44_001/checkpoint_two_d_specialist32_w0p65.pt",
+    "sha256": "ebf2a5730d52134c0f8fd9ce52587878a09e9533c43baee12631c3cfb90d5380",
+    "seed": 44,
+    "mode": "two_d_specialist32_w0p65",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p65_seed44_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p65_seed44_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p65_seed44_001/queries_two_d_specialist32_w0p65.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p5_seed45_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p5_seed45_001/checkpoint_two_d_specialist32_w0p5.pt",
+    "sha256": "0a86089c8ffad7bca641854a4dfe36cf14081454c147ed6548e4adbb09af44a2",
+    "seed": 45,
+    "mode": "two_d_specialist32_w0p5",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p5_seed45_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p5_seed45_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p5_seed45_001/queries_two_d_specialist32_w0p5.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p75_seed45_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p75_seed45_001/checkpoint_two_d_specialist32_w0p75.pt",
+    "sha256": "85bf8443be6b0427b20eb73a4fec2fab5b4e949ad46e3b2389a500fe8defc0b6",
+    "seed": 45,
+    "mode": "two_d_specialist32_w0p75",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p75_seed45_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p75_seed45_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p75_seed45_001/queries_two_d_specialist32_w0p75.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p65_seed45_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p65_seed45_001/checkpoint_two_d_specialist32_w0p65.pt",
+    "sha256": "4935d2dafe864d75a4d66a9ab4c8af3d23b554bdda2764b6f4ae6e527ad80ede",
+    "seed": 45,
+    "mode": "two_d_specialist32_w0p65",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p65_seed45_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p65_seed45_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p65_seed45_001/queries_two_d_specialist32_w0p65.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p5_seed46_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p5_seed46_001/checkpoint_two_d_specialist32_w0p5.pt",
+    "sha256": "fba030f7e0faf5b86fb879987f2178f5d730ef9f6a787d1a6968546e06883425",
+    "seed": 46,
+    "mode": "two_d_specialist32_w0p5",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p5_seed46_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p5_seed46_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p5_seed46_001/queries_two_d_specialist32_w0p5.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p75_seed46_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p75_seed46_001/checkpoint_two_d_specialist32_w0p75.pt",
+    "sha256": "73e1e008d6022a452f07535dfa07dbb68e85cf7583b1ceebefb3064ee7df32cd",
+    "seed": 46,
+    "mode": "two_d_specialist32_w0p75",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p75_seed46_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p75_seed46_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p75_seed46_001/queries_two_d_specialist32_w0p75.csv"
+  },
+  {
+    "id": "depth36_teacher_06065_w0p65_seed46_001",
+    "group": "followup",
+    "study": "depth36_teacher_06065_001",
+    "source_checkpoint": "runs/depth36_teacher_06065_w0p65_seed46_001/checkpoint_two_d_specialist32_w0p65.pt",
+    "sha256": "58aa54404c94b81ce2f55c2f8a740f376e4d5dd7ebfdd7ff8de25bd7c8aa65fe",
+    "seed": 46,
+    "mode": "two_d_specialist32_w0p65",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_06065_w0p65_seed46_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_06065_w0p65_seed46_001",
+    "queries": "evidence/runs/depth36_teacher_06065_w0p65_seed46_001/queries_two_d_specialist32_w0p65.csv"
+  },
+  {
+    "id": "depth36_teacher_075_w0p75_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_075_001",
+    "source_checkpoint": "runs/depth36_teacher_075_w0p75_seed42_001/checkpoint_two_d_specialist32_w0p75.pt",
+    "sha256": "75f3b997da8a01a6509166995ea475c8f56fcf4da5ee4039a4ea0f00e6a6ef5e",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p75",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_075_w0p75_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_075_w0p75_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_075_w0p75_seed42_001/queries_two_d_specialist32_w0p75.csv"
+  },
+  {
+    "id": "depth36_teacher_low_w0p1_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_low_001",
+    "source_checkpoint": "runs/depth36_teacher_low_w0p1_seed42_001/checkpoint_two_d_specialist32_w0p1.pt",
+    "sha256": "b04ba8867d5a4b84d14b1fcc8ed2eeb9088b8c005bfa03c1cfe091214fc001fa",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p1",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_low_w0p1_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_low_w0p1_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_low_w0p1_seed42_001/queries_two_d_specialist32_w0p1.csv"
+  },
+  {
+    "id": "depth36_teacher_low_w0p01_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_low_001",
+    "source_checkpoint": "runs/depth36_teacher_low_w0p01_seed42_001/checkpoint_two_d_specialist32_w0p01.pt",
+    "sha256": "484f86220897f0a42ef07ca2d263a477d61c071786bf1641761ef0659aea6fcc",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p01",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_low_w0p01_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_low_w0p01_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_low_w0p01_seed42_001/queries_two_d_specialist32_w0p01.csv"
+  },
+  {
+    "id": "depth36_teacher_mid_w0p3_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_mid_001",
+    "source_checkpoint": "runs/depth36_teacher_mid_w0p3_seed42_001/checkpoint_two_d_specialist32_w0p3.pt",
+    "sha256": "e733109d7ef285d25fefd4c6d8a009b606a0117e72153cca4908f7593ed87069",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p3",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_mid_w0p3_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_mid_w0p3_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_mid_w0p3_seed42_001/queries_two_d_specialist32_w0p3.csv"
+  },
+  {
+    "id": "depth36_teacher_mid_w0p5_seed42_001",
+    "group": "followup",
+    "study": "depth36_teacher_mid_001",
+    "source_checkpoint": "runs/depth36_teacher_mid_w0p5_seed42_001/checkpoint_two_d_specialist32_w0p5.pt",
+    "sha256": "4399901c6823d3c0c0cfba171681f3542b66f1a0122d73b588adb2d35c139bad",
+    "seed": 42,
+    "mode": "two_d_specialist32_w0p5",
+    "training_settings": [
+      [
+        6,
+        128
+      ],
+      [
+        6,
+        32
+      ],
+      [
+        3,
+        128
+      ],
+      [
+        3,
+        32
+      ]
+    ],
+    "architecture": "deep_head",
+    "path": "models/checkpoints/depth36_teacher_mid_w0p5_seed42_001.pt",
+    "steps": 3000,
+    "lr": 1e-05,
+    "evidence_dir": "evidence/runs/depth36_teacher_mid_w0p5_seed42_001",
+    "queries": "evidence/runs/depth36_teacher_mid_w0p5_seed42_001/queries_two_d_specialist32_w0p5.csv"
+  }
+]
